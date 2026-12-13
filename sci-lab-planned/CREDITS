@@ -1,0 +1,25 @@
+Sci Lab — Planned, Not Just Made · third-party assets in this film
+
+Voice
+  Narration: Microsoft Edge neural text-to-speech, voice ar-IQ-BasselNeural, via edge-tts (https://github.com/rany2/edge-tts, LGPL-3.0 / GPL-3.0 tool).
+  The voice itself is Microsoft's online service: check Microsoft's terms before commercial use.
+
+Music (original score written for this film, played with sampled instruments)
+  Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Samples (CC0): FreePats project (freepats.zenvoid.org) — kalimba; VS Chamber Orchestra: Community Edition (Versilian Studios) — violins, cellos;
+  Versilian Community Sample Library (Versilian Studios) — glockenspiel.
+
+Sound effects and paper textures
+  Synthesized in code for this film (no third-party recordings).
+
+Fonts (SIL Open Font License 1.1, via Google Fonts)
+  Aref Ruqaa — Abdullah Aref
+  Amiri — Khaled Hosny
+  Cormorant Garamond — Christian Thalmann (Catharsis Fonts)
+  IBM Plex Mono — IBM
+
+Drawing engine
+  Watercolor stroke engine adapted from the Lemo-Opuscar style library (watercolor style).
+
+Logo and brand
+  "Sci Lab", "Planned, Not Just Made" and the Sci Lab logo belong to Sci Lab.
